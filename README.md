@@ -1,5 +1,14 @@
 ## Hi there 👋
 
+### Certifications & Badges
+
+<p align="left">
+  <a href="https://www.credly.com/badges/9849a6a7-1be2-41ee-81e9-d77a6ef71fff/public_url" target="_blank">
+    <img src="PASTE_YOUR_BADGE_IMAGE_URL_HERE" alt="Credly Badge" width="120" />
+  </a>
+</p>
+
+<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="9849a6a7-1be2-41ee-81e9-d77a6ef71fff" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
 <!--
 **TechWizard-007/TechWizard-007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
