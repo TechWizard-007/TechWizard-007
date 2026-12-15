@@ -10,11 +10,17 @@ I love high-level abstractions—and I equally enjoy ripping the hood off the se
 
 ### What I Actually Build
 
-- **[MAGS (Modular Asset Generation System)](https://github.com/TechWizard-007)** — Multi-instance LLM orchestration (`Llama 3` + `LangChain` + `LangGraph`) wired straight into **Blender 5.1** to procedurally generate 3D geometry and materials. LLMs handle the structured planning; deterministic Python scripts do the heavy lifting—because letting an AI freestyle raw `bpy` code unsupervised sounds like a great way to lose an entire weekend.
-- **[VeriLLM](https://github.com/TechWizard-007)** — Evaluation harness and local video-analysis pipeline (`FFmpeg`, `LangGraph`, `Qwen3-VL`) built to grade LLM outputs on actual substance rather than vibes. Turns out, *sounding* confident and *being* correct are two completely different professions—and most models are applying for both.
+- **[MAGS (Multimodal Agentic Generation System)](https://github.com/TechWizard-007/mags_v2)** — Multi-instance LLM orchestration (`Llama 3` + `LangChain` + `LangGraph`) wired straight into **Blender 5.1** to procedurally generate 3D geometry and materials. LLMs handle the structured planning; deterministic Python scripts do the heavy lifting—because letting an AI freestyle raw `bpy` code unsupervised sounds like a great way to lose an entire weekend.
+ 
+- **[VeriLLM](https://github.com/TechWizard-007/Capestone_Verillm)** — Evaluation harness and local video-analysis pipeline (`FFmpeg`, `LangGraph`, `Qwen3-VL`) built to grade LLM outputs on actual substance rather than vibes. Turns out, *sounding* confident and *being* correct are two completely different professions—and most models are applying for both.
+ 
 - **[Project AURA](https://github.com/TechWizard-007/project_AURA)** — Automated multimodal video indexing and retrieval pipeline (`Qwen3-VL`, `Whisper`, `BGE-M3`, `ChromaDB`). Built so videos can be searched by what actually happens inside them, rather than `final_v3_REAL_USE_THIS.mp4` filenames and prayer.
-- **Custom Blender MCP Server** — Model Context Protocol bridge giving LLMs structured, tool-verified control over 3D scene workflows without hallucinating vertices into the shadow realm.
-- **Idea Garden** — Dark-mode personal knowledge graph and interactive node-network app compiled to Android, for all the 2 AM ideas that refuse to stay in a flat to-do list.
+ 
+- **[RAG Project](https://github.com/TechWizard-007/RAG_Project)** — An advanced retrieval-augmented generation system focused on handling semantic drift and context fragmentation in non-linear, philosophical text corpora.
+ 
+- **[Housing DataScience](https://github.com/TechWizard-007/Housing_DataScience)** — A small data science project exploring California housing-price prediction with machine-learning algorithms, including Random Forest, using the Kaggle housing dataset.
+ 
+- **[Book Recommendation System](https://github.com/TechWizard-007/bookRecommendationSystem)** — A book recommendation system built around retrieval-augmented generation, bringing semantic search into the business of finding your next read.- 
 
 ---
 
